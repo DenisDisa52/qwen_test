@@ -1,1 +1,7 @@
-(bybit_top10.py is a source file, so no ignores needed)
+```
+# Export files
+bybit_export_*.json
+bybit_export_*.csv
+# Cache files
+bybit_cache.json
+```
