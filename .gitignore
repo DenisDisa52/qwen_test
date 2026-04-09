@@ -1,0 +1,10 @@
+```
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Output files
+output_sample.txt
+run_output.txt
+```
