@@ -1,0 +1,137 @@
+[
+  {
+    "symbol": "BTCUSDT",
+    "lastPrice": 71502.0,
+    "price24hPcnt": -0.0022,
+    "price24hPcnt_percent": -0.22,
+    "turnover24h": 960481157.4556373,
+    "volume24h": "13455.954425",
+    "timestamp": "2026-04-09T10:05:10.589797"
+  },
+  {
+    "symbol": "ETHUSDT",
+    "lastPrice": 2191.68,
+    "price24hPcnt": -0.0258,
+    "price24hPcnt_percent": -2.58,
+    "turnover24h": 250489899.8205872,
+    "volume24h": "113132.24287",
+    "timestamp": "2026-04-09T10:05:10.589848"
+  },
+  {
+    "symbol": "USDCUSDT",
+    "lastPrice": 0.9999,
+    "price24hPcnt": -0.0001,
+    "price24hPcnt_percent": -0.01,
+    "turnover24h": 163398402.088114,
+    "volume24h": "163413389.69",
+    "timestamp": "2026-04-09T10:05:10.589858"
+  },
+  {
+    "symbol": "AAVEUSDT",
+    "lastPrice": 90.39,
+    "price24hPcnt": -0.0545,
+    "price24hPcnt_percent": -5.45,
+    "turnover24h": 74576527.609036,
+    "volume24h": "798115.2285",
+    "timestamp": "2026-04-09T10:05:10.589865"
+  },
+  {
+    "symbol": "SOLUSDT",
+    "lastPrice": 82.6,
+    "price24hPcnt": -0.0241,
+    "price24hPcnt_percent": -2.41,
+    "turnover24h": 44013144.962732,
+    "volume24h": "528710.285",
+    "timestamp": "2026-04-09T10:05:10.589872"
+  },
+  {
+    "symbol": "XRPUSDT",
+    "lastPrice": 1.3383,
+    "price24hPcnt": -0.0315,
+    "price24hPcnt_percent": -3.15,
+    "turnover24h": 39395334.600398,
+    "volume24h": "29176276.74",
+    "timestamp": "2026-04-09T10:05:10.589903"
+  },
+  {
+    "symbol": "HYPEUSDT",
+    "lastPrice": 39.14,
+    "price24hPcnt": -0.0069,
+    "price24hPcnt_percent": -0.69,
+    "turnover24h": 33105658.56183,
+    "volume24h": "852707.039",
+    "timestamp": "2026-04-09T10:05:10.589909"
+  },
+  {
+    "symbol": "EDGEUSDT",
+    "lastPrice": 0.9558,
+    "price24hPcnt": -0.1014,
+    "price24hPcnt_percent": -10.14,
+    "turnover24h": 31729128.861,
+    "volume24h": "32097147.6",
+    "timestamp": "2026-04-09T10:05:10.589916"
+  },
+  {
+    "symbol": "XAUTUSDT",
+    "lastPrice": 4708.3,
+    "price24hPcnt": -0.0098,
+    "price24hPcnt_percent": -0.98,
+    "turnover24h": 27994584.257825,
+    "volume24h": "5935.18557",
+    "timestamp": "2026-04-09T10:05:10.589923"
+  },
+  {
+    "symbol": "MONUSDT",
+    "lastPrice": 0.03054,
+    "price24hPcnt": -0.0357,
+    "price24hPcnt_percent": -3.57,
+    "turnover24h": 27011928.975916,
+    "volume24h": "858385016.2",
+    "timestamp": "2026-04-09T10:05:10.589930"
+  },
+  {
+    "symbol": "DOGEUSDT",
+    "lastPrice": 0.09196,
+    "price24hPcnt": -0.0325,
+    "price24hPcnt_percent": -3.25,
+    "turnover24h": 17798738.765266,
+    "volume24h": "191556368.3",
+    "timestamp": "2026-04-09T10:05:10.589936"
+  },
+  {
+    "symbol": "MNTUSDT",
+    "lastPrice": 0.6606,
+    "price24hPcnt": -0.0267,
+    "price24hPcnt_percent": -2.67,
+    "turnover24h": 11960007.518651,
+    "volume24h": "17913485.14",
+    "timestamp": "2026-04-09T10:05:10.589943"
+  },
+  {
+    "symbol": "USDEUSDT",
+    "lastPrice": 0.9999,
+    "price24hPcnt": 0.0,
+    "price24hPcnt_percent": 0.0,
+    "turnover24h": 11248326.558421,
+    "volume24h": "11249159.34",
+    "timestamp": "2026-04-09T10:05:10.589949"
+  },
+  {
+    "symbol": "XPLUSDT",
+    "lastPrice": 0.11911,
+    "price24hPcnt": -0.1049,
+    "price24hPcnt_percent": -10.49,
+    "turnover24h": 6317322.177713,
+    "volume24h": "50488199.6",
+    "timestamp": "2026-04-09T10:05:10.589955"
+  },
+  {
+    "symbol": "FIGHTUSDT",
+    "lastPrice": 0.003443,
+    "price24hPcnt": 0.0923,
+    "price24hPcnt_percent": 9.23,
+    "turnover24h": 5969683.5595746,
+    "volume24h": "1775857536.8",
+    "timestamp": "2026-04-09T10:05:10.589960"
+  }
+]
